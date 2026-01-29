@@ -1,0 +1,71 @@
+:root {
+  --bg: #ffffff;
+  --text: #222;
+  --card: #f3f3f3;
+}
+
+.dark {
+  --bg: #121212;
+  --text: #ffffff;
+  --card: #1f1f1f;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* Navbar */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.buttons button {
+  margin: 10px;
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.github {
+  background: #000;
+  color: #fff;
+}
+
+.learn {
+  border: 2px solid #000;
+  background: transparent;
+}
+
+/* Cards */
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px;
+}
+
+.card {
+  background: var(--card);
+  padding: 20px;
+  width: 220px;
+  border-radius: 12px;
+  text-align: center;
+}
